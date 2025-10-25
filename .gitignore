@@ -1,0 +1,28 @@
+# Environment Variables
+.env
+
+# WordPress Files
+wordpress/
+wp-content/
+
+# Database
+*.sql
+*.sql.gz
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
